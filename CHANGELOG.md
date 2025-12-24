@@ -4,3 +4,4 @@
 - 2025-12-18: improve error handling in deploy script
 - 2025-12-24: add batch mint support
 - 2025-12-24: fix royalty calculation
+- 2025-12-24: add events for tracking
