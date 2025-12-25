@@ -5,3 +5,4 @@
 - 2025-12-24: add batch mint support
 - 2025-12-24: fix royalty calculation
 - 2025-12-24: add events for tracking
+- 2025-12-25: add opensea metadata fields
