@@ -6,3 +6,4 @@
 - 2025-12-24: fix royalty calculation
 - 2025-12-24: add events for tracking
 - 2025-12-25: add opensea metadata fields
+- 2025-12-27: add opensea metadata fields
