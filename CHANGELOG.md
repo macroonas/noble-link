@@ -10,3 +10,4 @@
 - 2025-12-27: add metadata generation script
 - 2025-12-28: style landing page
 - 2025-12-28: improve error handling in deploy script
+- 2025-12-28: update README with setup instructions
