@@ -8,3 +8,4 @@
 - 2025-12-25: add opensea metadata fields
 - 2025-12-27: add opensea metadata fields
 - 2025-12-27: add metadata generation script
+- 2025-12-28: style landing page
